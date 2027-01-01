@@ -110,7 +110,7 @@ export const content = {
         eyebrow: 'Full day',
         title: 'Luján & Maipú',
         duration: 'Up to 8 hours',
-        price: 113,
+        price: 110,
         seats: '1-4 guests',
         blurb:
           'Three classic wineries within a 40-minute drive of the city. Best for a first-time Mendoza day.',
@@ -131,7 +131,7 @@ export const content = {
         eyebrow: 'Full day',
         title: 'Valle de Uco',
         duration: 'Up to 10 hours',
-        price: 146,
+        price: 160,
         seats: '1-4 guests',
         blurb:
           'The high-altitude valley everyone comes for — about 1.5h each way, world-class wineries, panoramic views.',
@@ -537,7 +537,7 @@ export const content = {
         eyebrow: 'Día completo',
         title: 'Luján y Maipú',
         duration: 'Hasta 8 horas',
-        price: 113,
+        price: 110,
         seats: '1-4 pasajeros',
         blurb:
           'Tres bodegas clásicas a menos de 40 minutos de la ciudad. Ideal para un primer día en Mendoza.',
@@ -558,7 +558,7 @@ export const content = {
         eyebrow: 'Día completo',
         title: 'Valle de Uco',
         duration: 'Hasta 10 horas',
-        price: 146,
+        price: 160,
         seats: '1-4 pasajeros',
         blurb:
           'El valle de altura que todos quieren conocer: cerca de 1,5 h por tramo, bodegas de nivel mundial y vistas panorámicas.',
@@ -964,7 +964,7 @@ export const content = {
         eyebrow: 'Dia inteiro',
         title: 'Luján e Maipú',
         duration: 'Até 8 horas',
-        price: 113,
+        price: 110,
         seats: '1-4 passageiros',
         blurb:
           'Três vinícolas clássicas a menos de 40 minutos da cidade. Ideal para um primeiro dia em Mendoza.',
@@ -985,7 +985,7 @@ export const content = {
         eyebrow: 'Dia inteiro',
         title: 'Valle de Uco',
         duration: 'Até 10 horas',
-        price: 146,
+        price: 160,
         seats: '1-4 passageiros',
         blurb:
           'O vale de altitude que todo mundo quer conhecer: cerca de 1,5 h por trecho, vinícolas de nível mundial e vistas panorâmicas.',

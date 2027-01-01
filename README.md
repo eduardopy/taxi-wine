@@ -143,7 +143,8 @@ GitHub Pages is also configured as a secondary preview. Its workflow passes `AST
 
 Business details still to confirm:
 
-- [ ] Confirm prices (`$113`, `$146`, `$18/hr`, `$23`, extra hour `USD 14`); these are retained at the owner's request but were not confirmed in the original handoff.
+- [x] Confirmed full-day prices: Luján & Maipú `USD 110`; Valle de Uco `USD 160`.
+- [ ] Confirm unchanged hourly, airport and extra-hour rates (`$18/hr`, `$23`, extra hour `USD 14`).
 - [ ] Confirm experience itineraries and availability, which were inferred from Instagram posts in the original handoff.
 - [ ] Confirm service and payment details, including response times, language fluency, and accepted payment methods.
 - [ ] Add real TripAdvisor / Google reviews when available; the site currently shows trust cards, not reviews.
